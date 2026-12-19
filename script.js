@@ -320,7 +320,7 @@ requestAnimationFrame(runParticles);
    ========================================================================== */
 (function attachPersonalMessage() {
   // ✏️ TYPE YOUR PERSONAL MESSAGE HERE:
-  const myMessage = " a very happy birthday senior, Wishing you a wonderful year ahead with alot joy and success. ones again a very Happy Birthday!";
+  const myMessage = " a very happy birthday riya , Wishing you a wonderful year ahead with alot joy and success. ones again a very Happy Birthday!";
 
   const photoStage = document.getElementById('photoReveal');
   if (photoStage) {
